@@ -1,4 +1,4 @@
-<img src="https://feascript.github.io/FEAScript-website/assets/feascript-custom-code.png" width="80" alt="FEAScript custom code logo">
+<img src="https://feascript.github.io/FEAScript-website/assets/feascript-scribbler.png" width="80" alt="FEAScript Scribbler examples logo">
 
 # FEAScript-Scribbler-examples
 
